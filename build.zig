@@ -102,7 +102,7 @@ pub fn build(b: *Build) !void {
     const bindgen_exe = bindgen.build(b, .{
         .headers = headers,
         .target = b.graph.host,
-        .optimize = .Debug,
+        .optimize = .ReleaseSafe,
         .precision = precision,
         .architecture = architecture,
     });
